@@ -4,6 +4,7 @@
 * Bootstrapping Spring
 * First Springboot application
 * Customizing configuration
+* Spring Rest
 * Testing
 * Spring Actuator
 * Deploying Springboot applications
