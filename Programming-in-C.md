@@ -37,4 +37,4 @@
 Could be an hour on weekdays or 6 hours on weekends. 
 
 ## Mode
-* Online (as of now)
+* Online - live classroom sessions (as of now)
