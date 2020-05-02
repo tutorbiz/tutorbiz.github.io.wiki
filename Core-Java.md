@@ -24,7 +24,7 @@
 * Reactive Programming (Basics)
 
 ## Project
-* Shopping application
+* Shopping application using the varioud design patterns
 
 ## Course Duration
 * 34 hours
