@@ -15,6 +15,9 @@
 * Transaction Management
 * Web MVC Framework
 
+## Project
+* A shopping cart application
+
 ## Course Duration
 * 35 hours
 
