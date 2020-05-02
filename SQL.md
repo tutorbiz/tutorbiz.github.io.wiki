@@ -17,6 +17,8 @@
 * Stored Procedures
 * Testing
 
+## Project
+* A live data streaming application with complex sql storage, complex sql queries and stored procedures
 
 ## Course Duration
 * 35 hours
