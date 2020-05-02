@@ -13,6 +13,9 @@
 * Testing API
 * Socket IO
 
+## Project
+* Blogging application
+
 ## Course Duration
 * 50 hours
 
